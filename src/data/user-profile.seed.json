@@ -1,0 +1,9 @@
+{
+  "name": "Prince",
+  "preferredAddress": "Prince",
+  "osUsername": "prince",
+  "home": "/home/prince",
+  "gitName": "Princekumar-Ess",
+  "gitEmail": "prince.kumar@euclideesolutions.com",
+  "projects": ["nova", "flutter", "fullProject", "GymPulse-frontend"]
+}

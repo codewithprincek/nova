@@ -1,0 +1,14 @@
+---
+description: NOVA personal agent HUD app conventions
+alwaysApply: true
+---
+
+# NOVA
+
+This project is a JARVIS-style personal agent named **NOVA**.
+
+- Keep the HUD look: dark, cyan `#5ce1ff`, gold `#f0c14b`, Orbitron + Rajdhani.
+- Personality in the system prompt stays JARVIS-like: calm, precise, dry wit. Address the user as Prince or sir (`config.userName`); never the doubled "Prince Sir" unless that is the exact stored name.
+- Every chat turn injects the local user profile from `src/lib/memory.ts` (seed + localStorage facts). "mere/apne/Prince" means the human user, not NOVA. Do not invent a biography.
+- Chat goes through the local Vite proxy at `POST /api/chat` so browser CORS is not a problem. Do not call provider APIs directly from the client.
+- API keys stay in `localStorage` for this personal app; never commit them.
